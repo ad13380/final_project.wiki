@@ -21,3 +21,10 @@ What is your time commitment?
 Pairing Dynamic:
 - Single pair for each sprint block
 - Keep an eye on pairings to make sure each person touches every technology
+
+## Team Charter
+
+We will make sure that everyone's learning is prioritised and that no one is left behind.
+That everyone should feel free to express their views, whether they be positive or negative.
+That everyone is enjoying the process and be aware of how everyone is doing emotionally.
+That no one is pressured to do more than they are comfortable with. 
