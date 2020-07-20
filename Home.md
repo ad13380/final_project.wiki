@@ -10,6 +10,13 @@ Tech stack:
 - Node/JS
 - React
 - DB 
+- Jest (testing)
 
 Interactivity?:
+
+MVP
+- A game
+- Single level
+- 1 problem to solve
+- Some kind of feedback
 
