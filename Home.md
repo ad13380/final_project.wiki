@@ -6,4 +6,10 @@ Project Idea:
 - Targeted at children [ages 7 - 16]
 - Interacting with answer
 
+Tech stack:
+- Node/JS
+- React
+- DB 
+
 Interactivity?:
+
